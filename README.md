@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Campus Pulse v3
 
 A React + Vite student portal with an Express API, MongoDB persistence, JWT sessions, secure password hashing, faculty leave approvals, and academic performance predictions.
@@ -66,3 +67,7 @@ Open http://localhost:3000.
 - First login creates a sample academic record for the student. These are illustrative sample values; replace them with verified institutional data before using this for real academic decisions.
 - Predictions are estimates for guidance, not official grades or placement/academic decisions.
 - Keep `.env` private. Use HTTPS and set secure deployment secrets before deploying publicly. For a production university deployment, add institutional SSO, audit logging, rate limiting, backups and role provisioning.
+=======
+# campus-pulse
+Student portal for attendance, academic performance and campus management.
+>>>>>>> 4fd9cb0df101049149538328aaaadfa4d13b5e7e
