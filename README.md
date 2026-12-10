@@ -284,6 +284,22 @@ Potential areas for further development include:
 - Improved reporting and data export capabilities.
 
 ---
+## Application Screenshots
+
+### Student Dashboard
+![Student Dashboard](screenshots/student-dashboard.png)
+
+### Faculty Dashboard
+![Faculty Dashboard](screenshots/faculty-dashboard.webp)
+
+### Academic Risk Monitor
+![Academic Risk Monitor](screenshots/faculty-dashboard.webp)
+
+### Leave Management
+![Leave Management](screenshots/leave-management.webp)
+
+### Authentication
+![Authentication](screenshots/authentication.webp)
 
 ## Repository
 
