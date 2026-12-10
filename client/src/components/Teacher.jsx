@@ -337,7 +337,11 @@ export default function Teacher({ user, onUserUpdate, onLogout }) {
           <div className="nav-section-label">Operations</div>
           <nav className="nav-group">
             <button className={`nav-btn ${tab === "leaves" ? "active" : ""}`} onClick={() => switchTab("leaves")}>
-              <Icon path="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              <button
+  className="icon-circle"
+  onClick={() => switchTab("leaves")}
+  title="Pending Leaves"
+  aria-label="View pending leave requests">
               Leave Approvals
               {pendingLeaves.length > 0 && <span className="nav-count">{pendingLeaves.length}</span>}
             </button>
@@ -371,6 +375,7 @@ export default function Teacher({ user, onUserUpdate, onLogout }) {
             <div className="search-box">
               <input
                 type="text"
+                aria-label="Search students by name, roll number, or email"
                 placeholder="Search students by name, roll number, or email..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
@@ -381,7 +386,7 @@ export default function Teacher({ user, onUserUpdate, onLogout }) {
 
           <div className="utility-actions">
             <span className="pill-select">{user?.program || "Faculty"}</span>
-            <button className="icon-circle" onClick={() => switchTab("leaves")} title="Pending Leaves">
+            <>
               <Icon path="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0" />
               {pendingLeaves.length > 0 && <span className="notif-dot" />}
             </button>
