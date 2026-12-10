@@ -600,6 +600,18 @@ export default function Student({ user, onUserUpdate, onLogout }) {
           </div>
         ) : (
           <>
+          {tab === "overview" && !analysis && !loading && (
+  <div className="bento-card">
+    <h2>Academic records are not available yet</h2>
+    <p className="muted">
+      Your academic dashboard will display attendance, GPA, and performance
+      insights once your academic records have been added.
+    </p>
+    <p className="muted">
+      Please contact your faculty if you think your records should already be available.
+    </p>
+  </div>
+)}
             {tab === "overview" && analysis && (
               <div className="stack-lg">
                 <div className="bento-top">
